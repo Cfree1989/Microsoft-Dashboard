@@ -7,6 +7,20 @@
         "CANVAS_APP_ID": "bf8bcdd6-d8c2-4ea7-805f-1c638bff70ff",
         "CANVAS_CLUSTER_CATEGORY": "prod"
       }
+    },
+    "canvas-authoring-student": {
+      "command": "C:\\Users\\cfree3\\.dotnet\\tools\\.store\\microsoft.powerapps.canvasauthoring.mcpserver\\1.1.5\\microsoft.powerapps.canvasauthoring.mcpserver.win-x64\\1.1.5\\tools\\any\\win-x64\\CanvasAuthoringMcpServer.exe",
+      "env": {
+        "CANVAS_ENVIRONMENT_ID": "Default-2d4dad3f-50ae-47d9-83a0-9ae2b1f466f8",
+        "CANVAS_APP_ID": "21d82d0e-29a1-4293-8d23-16fd6f6b1f2e",
+        "CANVAS_CLUSTER_CATEGORY": "prod"
+      }
+    },
+    "sharepoint": {
+      "url": "https://api.cursor.com/rest-mcp/sharepoint/mcp"
+    },
+    "flowagent": {
+      "command": "C:\\Users\\cfree3\\.cursor\\mcp-servers\\flowagent\\start.cmd"
     }
   }
 }
